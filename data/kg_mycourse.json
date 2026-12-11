@@ -1,0 +1,7 @@
+{"subject":"数字媒体设计基础","chapter":"界面视觉设计","nodes":[
+ {"id":"my_visual_hierarchy","name":"视觉层级","requires":[],"summary":"通过大小、对比、位置建立信息主次，引导视线。","pitfall":"所有元素同样突出会削弱层级。","items":[{"q":"建立层级可以优先调整什么？","options":["大小与对比","随机颜色","文件名","网速"],"answer":0,"explain":"大小和对比可以区分主次。"}]},
+ {"id":"my_grid_layout","name":"网格布局","requires":["my_visual_hierarchy"],"summary":"使用列、间距与对齐线组织页面，保持布局一致。","pitfall":"网格并不要求所有内容等宽。","items":[{"q":"网格的主要作用是什么？","options":["组织对齐","增加噪声","隐藏信息","替代文字"],"answer":0,"explain":"网格帮助内容对齐。"}]},
+ {"id":"my_affordance","name":"示能性","requires":["my_visual_hierarchy"],"summary":"按钮等界面元素通过外观提示用户可以进行的操作。","pitfall":"外观提示不等于真实可操作性。","items":[{"q":"按钮外观暗示可点击属于什么？","options":["示能性","分辨率","帧率","压缩"],"answer":0,"explain":"外观传达可能的操作。"}]},
+ {"id":"my_color_contrast","name":"色彩对比","requires":["my_visual_hierarchy"],"summary":"利用明度和色相差异突出重点并提高文字辨识度。","pitfall":"仅靠色相区分信息可能影响辨识。","items":[{"q":"文字可读性与什么相关？","options":["明度对比","文件大小","文件名","网速"],"answer":0,"explain":"足够的明度对比有助于阅读。"}]},
+ {"id":"my_feedback","name":"交互反馈","requires":["my_affordance"],"summary":"操作后通过状态变化或提示让用户知道系统已响应。","pitfall":"反馈应及时且清晰。","items":[{"q":"点击后显示加载状态属于什么？","options":["交互反馈","装饰图案","图像压缩","栅格化"],"answer":0,"explain":"加载状态反馈系统正在处理。"}]}
+]}

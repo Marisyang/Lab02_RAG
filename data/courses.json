@@ -1,0 +1,12 @@
+[
+ {"id":"series_convergence","course":"高等数学","name":"级数收敛","summary":"无穷级数部分和趋于有限极限则收敛，调和级数发散。","requires":["sequence_limit"],"pitfall":"通项趋于零是必要而非充分条件。"},
+ {"id":"sequence_limit","course":"高等数学","name":"数列极限","summary":"数列各项随着项数增大逐渐趋近某个固定数。","requires":[],"pitfall":"单调不一定有界。"},
+ {"id":"abs_cond_convergence","course":"高等数学","name":"绝对与条件收敛","summary":"绝对值级数收敛称绝对收敛；原级数收敛而绝对值级数发散称条件收敛。","requires":["series_convergence"],"pitfall":"条件收敛不能随意重排。"},
+ {"id":"derivative","course":"高等数学","name":"导数","summary":"导数刻画函数在一点附近的瞬时变化率。","requires":["sequence_limit"],"pitfall":"连续不一定可导。"},
+ {"id":"integral","course":"高等数学","name":"定积分","summary":"定积分是分割求和极限，可表示曲线下的有向面积。","requires":["derivative"],"pitfall":"定积分有正负号。"},
+ {"id":"matrix_multiply","course":"线性代数","name":"矩阵乘法","summary":"矩阵相乘要求左矩阵列数等于右矩阵行数。","requires":[],"pitfall":"矩阵乘法一般不满足交换律。"},
+ {"id":"linear_independence","course":"线性代数","name":"线性无关","summary":"只有零系数的线性组合得到零向量，向量组才线性无关。","requires":[],"pitfall":"向量个数超过维数时必然相关。"},
+ {"id":"eigenvalue","course":"线性代数","name":"特征值与特征向量","summary":"非零向量经矩阵变换后方向不变，缩放倍数是特征值。","requires":["matrix_multiply"],"pitfall":"特征向量不能是零向量。"},
+ {"id":"binary_search","course":"程序设计","name":"二分查找","summary":"有序数组通过比较中间元素并缩小范围进行二分查找。","requires":[],"pitfall":"注意边界和循环终止条件。"},
+ {"id":"recursion","course":"程序设计","name":"递归","summary":"函数调用自身解决规模更小的问题，并需要终止条件。","requires":[],"pitfall":"缺少终止条件可能造成栈溢出。"}
+]

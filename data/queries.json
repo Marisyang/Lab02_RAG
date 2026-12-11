@@ -1,0 +1,12 @@
+[
+ {"query":"当项值接近零就可以断定求和有界吗","expect":"series_convergence"},
+ {"query":"什么是条件收敛","expect":"abs_cond_convergence"},
+ {"query":"数列趋近固定数的定义","expect":"sequence_limit"},
+ {"query":"函数瞬时变化率是什么","expect":"derivative"},
+ {"query":"曲线下面积与积分","expect":"integral"},
+ {"query":"矩阵相乘的条件","expect":"matrix_multiply"},
+ {"query":"线性无关向量组","expect":"linear_independence"},
+ {"query":"矩阵变换后方向不变","expect":"eigenvalue"},
+ {"query":"折半定位目标","expect":"binary_search"},
+ {"query":"函数自己调用自己","expect":"recursion"}
+]
